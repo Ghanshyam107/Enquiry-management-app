@@ -28,3 +28,20 @@ A simple web application built using **Django (Backend)** and **ReactJS (Fronten
 1. Navigate to the backend folder:
    ```bash
    cd backend
+   
+python -m venv env
+env\Scripts\activate     # Windows
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+
+###   Frontend (React) Setup:
+cd my-react-app
+npm install
+npm run dev
+
+###  API Endpoints
+GET	/api/enquiries/	List all enquiries
+POST	/api/enquiries/	Create a new enquiry
+DELETE	/api/enquiries/<id>/	Delete enquiry by ID
+
